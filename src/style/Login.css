@@ -1,0 +1,32 @@
+/* Add this to your existing styles or create a new CSS file */
+.bg-white {
+  background-color: white !important; /* Use !important to ensure it overrides Bootstrap styles */
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  background: #1EA366;
+
+}
+
+.login-card {
+  width: 300px;
+  border-radius: 10%;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+
+.login-img {
+  height: 100px;
+  width: 150px;
+}
+
+.login-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
